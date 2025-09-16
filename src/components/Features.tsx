@@ -1,4 +1,7 @@
 const Features = () => {
+  const message = 'This is a feature component';
+  console.log(message);
+
   const features = [
     {
       icon: (
